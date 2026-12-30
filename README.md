@@ -1,5 +1,6 @@
 # RU TooltipProbe
-DAZ Studio 6.26 plugin that enhances Content Library tooltips with enlarged thumbnail previews using Lanczos 3 resampling.
+
+DAZ Studio 6.26
 
 TooltipProbe — Увеличенные подсказки Content Library для DAZ Studio
 TooltipProbe — плагин для DAZ Studio, который увеличивает изображения миниатюр в Content Library при наведении курсора мыши.
